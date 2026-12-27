@@ -1,0 +1,109 @@
+=== 静态检查 ===
+PASS | 注册表 60 款 | {"arcade":15,"puzzle":15,"board":13,"reflex":17}
+PASS | 分类计数 15/15/13/17
+PASS | id 零重复
+PASS | 名称零重复
+PASS | 60 个实现一一对应
+PASS | 新增 20 款带 isNew
+PASS | scoreDir 全款定义
+PASS | 对齐：滑块 left/width 用 offset 实测，无写死偏移
+PASS | 对齐：全页共用 --page-pad
+PASS | 滑动锁：body fixed 锁 + overscroll none + stage touch-action none + touchmove 非 passive 阻止
+PASS | 滑动锁：游戏内已关闭边缘左滑返回
+PASS | 排行榜如实标注本地性质
+PASS | 测试钩子 __MG 就绪
+=== 外壳流程 ===
+PASS | 首页渲染 60 张卡片 | 实际 60
+PASS | 首页 hero + 随机来一局按钮
+PASS | 新游戏角标 20 个
+PASS | 搜索「跳一跳」过滤到 1 款
+PASS | 搜索无结果空状态
+PASS | 分类 chip 计数 | 全部 60 街机 15 益智 15 棋牌 13 反应 17 收藏
+PASS | 对齐：chip 滑块 left/width 与选中 chip offset 实测一致 | 108px/86px
+PASS | 棋牌分类 13 款
+PASS | 收藏写入
+PASS | 底部导航 5 入口
+PASS | 切换 tab: cats
+PASS | 切换 tab: rank
+PASS | 切换 tab: favs
+PASS | 切换 tab: me
+PASS | 切换 tab: home
+PASS | 对齐：导航滑块 left/width 与选中入口 offset 实测一致 | 108px/86px
+PASS | 排行页：本地标注 + 成就分公式透明
+PASS | 排行页空状态（无假数据）
+PASS | 主题切深色
+PASS | 主题切回浅色（默认浅色）
+PASS | 随机来一局进入游戏
+PASS | 滑动锁：游戏打开 body/html 加 game-lock
+PASS | 滑动锁：退出游戏解除锁定并恢复滚动
+=== 60 款逐款完整流程 ===
+PASS | 贪吃蛇 | 状态变化(3/进行中 → 3/进行中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 俄罗斯方块 | 状态变化(0/进行中 → 0/进行中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 打砖块 | 状态变化(0/点屏幕开始 → 0/进行中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 飞翔小鸟 | 状态变化(0/点击开始 → 0/进行中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 吃豆人 | 状态变化(50/滑动开始 → 90/滑动开始) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 太空射击 | 状态变化(0/拖动战机 → 0/拖动战机) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 恐龙跑酷 | 状态变化(9/点击跳跃 → 33/点击跳跃) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 乒乓对决 | 状态变化(0 : 0/拖动左侧球拍 → 0 : 0/进行中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 接水果 | 状态变化(0/拖动篮子 → 0/拖动篮子) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 赛车变道 | 状态变化(0/点左右变道 → 0/点左右变道) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 跳一跳 | 状态变化(0/按住蓄力，松手跳 → 0/结束) | 真实触发结束弹窗 | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 切水果 | 状态变化(0/滑动切水果 · 3 条命 → 0/滑动切水果 · 3 条命) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 青蛙过河 | 状态变化(0/过河到对岸 · 3 条命 → 0/过河到对岸 · 3 条命) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 坦克大战 | 状态变化(0/移动坦克 · 3 条命 → 0/移动坦克 · 3 条命) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 钓鱼大师 | 状态变化(0/剩 10 竿 → 0/剩 9 竿) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 2048 | 状态变化(0/滑动合并 → 8/滑动合并) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 扫雷 | 状态变化(0/进行中 → 59/进行中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 数独 | 状态变化(39/进行中 → 39/进行中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 翻牌记忆 | 状态变化(0/翻开配对 → 1/翻开配对) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 数字华容道 | 状态变化(0/进行中 → 1/进行中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 熄灯挑战 | 状态变化(0/全部熄灭获胜 → 6/全部熄灭获胜) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 西蒙记忆 | 状态变化(0/待开始 → 0/结束) | 真实触发结束弹窗 | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 汉诺塔 | 状态变化(0/目标：移到最右 → 1/目标：移到最右) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 连连看 | 状态变化(36/消除全部获胜 → 34/消除全部获胜) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 三消乐 | 状态变化(30/得分 0 → 30/得分 0) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 推箱子 | 状态变化(0/推箱子 → 3/推箱子) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 迷宫探险 | 状态变化(0/计时中 → 0/计时中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 找不同 | 状态变化(0/找 5 处不同 → 3/已找 2/5 · 0 秒) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 水排序 | 状态变化(0/同色归一 → 1/同色归一) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 一笔画 | 状态变化(0/已连 0 / 8 边 → 1/已连 1 / 8 边) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 五子棋 | 状态变化(0/你执黑先行 → 1/轮到你) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 井字棋 | 状态变化(0/进行中 → 0/结束) | 真实触发结束弹窗 | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 四子棋 | 状态变化(0/你执红先行，点列落子 → 2/轮到你) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 黑白棋 | 状态变化(2 : 2/你执黑，点提示点 → 3 : 3/轮到你) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 国际跳棋 | 状态变化(12 : 12/你执红在下 → 12 : 12/你执红在下) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 石头剪刀布 | 状态变化(0/0 : 0 → 2/2 : 1) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 21点 | 状态变化(100/筹码 100 → 90/筹码 90) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 骰子比大小 | 状态变化(0/0 : 0 → 2/2 : 3) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 飞行棋 | 状态变化(0/你先掷 → 5/你先掷) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 高低牌 | 状态变化(0/连对 0 次 → 1/连对 1 次) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 老虎机 | 状态变化(100/筹码 100 → 90/筹码 90) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 轮盘 | 状态变化(100/筹码 100 → 90/筹码 100) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 斗兽棋 | 状态变化(0/你先行 → 0/轮到你) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 打地鼠 | 状态变化(0/待开始 → 10/剩 27 秒) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 反应速度 | 状态变化(—/0 / 5 次 → —/0 / 5 次) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 瞄准训练 | 状态变化(0/待开始 → 10/剩 30 秒) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | CPS点击 | 状态变化(0/待开始 → 6/剩 9.6 秒) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 打字竞速 | 状态变化(0/待开始 → 0/剩 60 秒) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 颜色辨别 | 状态变化(1/3 条命 → 1/结束) | 真实触发结束弹窗 | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 猜数字 | 状态变化(0/进行中 → 1/进行中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 猜单词 | 状态变化(0/剩 6 条命 → 0/剩 3 条命) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 口算挑战 | 状态变化(0/待开始 → 0/剩 60 秒) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 叠塔 | 状态变化(0/点击放下方块 → 2/点击放下方块) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 躲避陨石 | 状态变化(6/拖动飞船躲陨石 → 18/拖动飞船躲陨石) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 泡泡龙 | 状态变化(0/拖动瞄准，松手发射 → 0/拖动瞄准，松手发射) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 舒尔特方格 | 状态变化(0/待开始 → 0.3/下一个 3) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 节奏大师 | 状态变化(0/待开始 → 252/演奏中) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 平衡小球 | 状态变化(0/待开始 → 1/坚持 1 秒) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 数字记忆 | 状态变化(0/待开始 → 0/结束) | 真实触发结束弹窗 | 重开重置OK | 退出OK/锁解除/残留interval=0
+PASS | 快速分类 | 状态变化(0/待开始 → 20/剩 60 秒) | 加速结算(ctx.end) | 重开重置OK | 退出OK/锁解除/残留interval=0
+=== 排行榜落账复核 ===
+PASS | 60 局成绩全部落账 | history=60
+PASS | 排行页三榜渲染（综合/单项/最近）
+PASS | 单项榜奖台 + 前5列表
+PASS | 综合成就分计算 | achievement=6320
+PASS | 低分优游戏升序排行 | 翻牌记忆
+=== 汇总 ===
+游戏通过 60/60
+JS 运行时错误总数: 0
+失败项: 无

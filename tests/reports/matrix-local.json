@@ -1,0 +1,2477 @@
+{
+ "base": "http://localhost:8931/",
+ "tag": "local",
+ "at": "2026-12-28T17:35:36.916Z",
+ "total": 60,
+ "passed": 60,
+ "results": [
+  {
+   "slug": "snake",
+   "title": "贪吃蛇",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "3",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "贪吃蛇"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "3",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "tetris",
+   "title": "俄罗斯方块",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "俄罗斯方块"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "breakout",
+   "title": "打砖块",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "打砖块"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "flappy",
+   "title": "飞翔小鸟",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "飞翔小鸟"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "pacman",
+   "title": "吃豆人",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "50",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "吃豆人"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "50",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "shooter",
+   "title": "太空射击",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "太空射击"
+   },
+   "after": {
+    "state": "剩 2 条命",
+    "score": "20",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "dino",
+   "title": "恐龙跑酷",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "20",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "恐龙跑酷"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "42",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "pong",
+   "title": "乒乓对决",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0 : 0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "乒乓对决"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0 : 0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "catch",
+   "title": "接水果",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "接水果"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "racer",
+   "title": "赛车变道",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "赛车变道"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "jump",
+   "title": "跳一跳",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "跳一跳"
+   },
+   "after": {
+    "state": "结束",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "slice",
+   "title": "切水果",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "切水果"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "frogger",
+   "title": "青蛙过河",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "青蛙过河"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "tank",
+   "title": "坦克大战",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "坦克大战"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "fishing",
+   "title": "钓鱼大师",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "钓鱼大师"
+   },
+   "after": {
+    "state": "剩 8 竿",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "g2048",
+   "title": "2048",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "2048"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "4",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "mines",
+   "title": "扫雷",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "扫雷"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "34",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "sudoku",
+   "title": "数独",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "39",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "数独"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "39",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "memory",
+   "title": "翻牌记忆",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "翻牌记忆"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "klotski",
+   "title": "数字华容道",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "数字华容道"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "lights",
+   "title": "熄灯挑战",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "熄灯挑战"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "2",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "simon",
+   "title": "西蒙记忆",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "西蒙记忆"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "hanoi",
+   "title": "汉诺塔",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "汉诺塔"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "1",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "linklink",
+   "title": "连连看",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "36",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "连连看"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "36",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "match3",
+   "title": "三消乐",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "30",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "三消乐"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "30",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "sokoban",
+   "title": "推箱子",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 5,
+    "title": "推箱子"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "2",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 5
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "maze",
+   "title": "迷宫探险",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 5,
+    "title": "迷宫探险"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "1",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 5
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "spotdiff",
+   "title": "找不同",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "已找 0/5 · 0 秒",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "找不同"
+   },
+   "after": {
+    "state": "已找 0/5 · 1 秒",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "watersort",
+   "title": "水排序",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "水排序"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "onestroke",
+   "title": "一笔画",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "一笔画"
+   },
+   "after": {
+    "state": "已连 0 / 8 边",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "gomoku",
+   "title": "五子棋",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "五子棋"
+   },
+   "after": {
+    "state": "轮到你",
+    "score": "1",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "tictactoe",
+   "title": "井字棋",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "井字棋"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "connect4",
+   "title": "四子棋",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "四子棋"
+   },
+   "after": {
+    "state": "轮到你",
+    "score": "4",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "reversi",
+   "title": "黑白棋",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "2 : 2",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "黑白棋"
+   },
+   "after": {
+    "state": "轮到你",
+    "score": "3 : 3",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "checkers",
+   "title": "国际跳棋",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "12 : 12",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "国际跳棋"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "12 : 12",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "rps",
+   "title": "石头剪刀布",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "石头剪刀布"
+   },
+   "after": {
+    "state": "0 : 0",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "blackjack",
+   "title": "21点",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "100",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "21点"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "100",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "dice",
+   "title": "骰子比大小",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "骰子比大小"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "ludo",
+   "title": "飞行棋",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "飞行棋"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "1",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "highlow",
+   "title": "高低牌",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "高低牌"
+   },
+   "after": {
+    "state": "连对 1 次",
+    "score": "1",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "slots",
+   "title": "老虎机",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "100",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "老虎机"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "90",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "roulette",
+   "title": "轮盘",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "100",
+    "skel": false,
+    "stageChildren": 5,
+    "title": "轮盘"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "100",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 5
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "animals",
+   "title": "斗兽棋",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "斗兽棋"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "whack",
+   "title": "打地鼠",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "打地鼠"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "reaction",
+   "title": "反应速度",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "—",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "反应速度"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "—",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "aim",
+   "title": "瞄准训练",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "瞄准训练"
+   },
+   "after": {
+    "state": "剩 30 秒",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "cps",
+   "title": "CPS点击",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "CPS点击"
+   },
+   "after": {
+    "state": "剩 9.4 秒",
+    "score": "1",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "typing",
+   "title": "打字竞速",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 5,
+    "title": "打字竞速"
+   },
+   "after": {
+    "state": "剩 60 秒",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 5
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "color",
+   "title": "颜色辨别",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "1",
+    "skel": false,
+    "stageChildren": 3,
+    "title": "颜色辨别"
+   },
+   "after": {
+    "state": "剩 1 条命",
+    "score": "1",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 3
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "guessnum",
+   "title": "猜数字",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 5,
+    "title": "猜数字"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 5
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "guessword",
+   "title": "猜单词",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 5,
+    "title": "猜单词"
+   },
+   "after": {
+    "state": "剩 5 条命",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 5
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "math",
+   "title": "口算挑战",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 5,
+    "title": "口算挑战"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 5
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "stack",
+   "title": "叠塔",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "叠塔"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "2",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "dodge",
+   "title": "躲避陨石",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "13",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "躲避陨石"
+   },
+   "after": {
+    "state": "被击中，剩 2 条命",
+    "score": "29",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "bubble",
+   "title": "泡泡龙",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 2,
+    "title": "泡泡龙"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 2
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "schulte",
+   "title": "舒尔特方格",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "舒尔特方格"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "rhythm",
+   "title": "节奏大师",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "节奏大师"
+   },
+   "after": {
+    "state": "演奏中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "balance",
+   "title": "平衡小球",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 4,
+    "title": "平衡小球"
+   },
+   "after": {
+    "state": "坚持 0 秒",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 4
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "nummemory",
+   "title": "数字记忆",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 6,
+    "title": "数字记忆"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 6
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  },
+  {
+   "slug": "classify",
+   "title": "快速分类",
+   "checks": {
+    "entry": true,
+    "load": true,
+    "initialNotEnd": true,
+    "input": true,
+    "noLoadingResidue": true,
+    "restart": true,
+    "back": true,
+    "reenter": true,
+    "directVisit": true,
+    "noConsoleError": true,
+    "no404": true,
+    "mobile375": true
+   },
+   "errors": [],
+   "notfound": [],
+   "before": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false,
+    "stageChildren": 5,
+    "title": "快速分类"
+   },
+   "after": {
+    "state": "进行中",
+    "score": "0",
+    "skel": false
+   },
+   "mobile": {
+    "sw": 375,
+    "iw": 375,
+    "skel": false,
+    "children": 5
+   },
+   "mobileErrors": [],
+   "mobileNotfound": [],
+   "pass": true
+  }
+ ],
+ "site": {
+  "cards": 60,
+  "search": true,
+  "themePersist": true,
+  "rankWritten": true,
+  "errors": [],
+  "notfound": []
+ }
+}

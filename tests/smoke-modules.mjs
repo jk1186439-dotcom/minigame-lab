@@ -6,7 +6,7 @@ class El{
  constructor(tag){this.tagName=tag;this.children=[];this.style={setProperty(){}};this.dataset={};
   this.classList={add(){},remove(){},toggle(){},contains:()=>false};
   this.clientWidth=360;this.clientHeight=420;this.offsetWidth=86;this.textContent='';this._html='';}
- set innerHTML(v){this._html=v;}get innerHTML(){return this._html;}
+ set innerHTML(v){this._html=v;if(v==='')this.children=[];}get innerHTML(){return this._html;}
  appendChild(c){this.children.push(c);c.parentElement=this;return c;}
  append(...cs){cs.forEach(c=>this.appendChild(c));}
  remove(){}
@@ -70,5 +70,18 @@ try{
   const ctx=makeCtx(g);const d=mod.default.mount(ctx.root,ctx);await new Promise(r=>setTimeout(r,10));d&&d();ctx.destroy();}
  console.log('PASS switch x20');
 }catch(e){fail++;console.log('FAIL switch',e.message);}
+// 回归：加载骨架必须在 mount 前清除，初始状态非结束（真机截图 bug）
+try{
+ const {GameLoader}=await import(path.join(root,'shared/game-loader.js'));
+ for(const g of games){
+  const ctx=makeCtx(g);ctx.root.innerHTML='<div class="skel-game">加载中…</div>';
+  const loader=new GameLoader();
+  await loader.load(g,ctx.root,ctx);
+  if(ctx.root.innerHTML.includes('skel-game')||ctx.root.innerHTML.includes('加载中'))throw new Error(g.slug+' loading residue');
+  if(loader.state!=='mounted')throw new Error(g.slug+' state '+loader.state);
+  loader.destroy();ctx.destroy();
+ }
+ console.log('PASS loader clears loading x60');
+}catch(e){fail++;console.log('FAIL loader-clear',e.message);}
 console.log(fail?fail+' FAIL':'ALL 60 MOUNT PASS');
 process.exit(fail?1:0);

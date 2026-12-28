@@ -664,10 +664,11 @@ async function startGame(game){
   const hint=h('div','op-hint',game.controls&&game.controls[0]?game.controls[0]+'操作':'开始游戏');
   try{
     await loader.load(game,stage,ctx);
+    stage.querySelectorAll('.skel-game').forEach(el=>el.remove());
     stage.appendChild(hint);setTimeout(()=>{hint.classList.add('fade');setTimeout(()=>hint.remove(),600);},3000);
-    $('#gpState').textContent='进行中';
+    if(!ctx.over)$('#gpState').textContent='进行中';
   }catch(err){
-    console.error(game.id,err);
+    console.error(game.id,err);$('#gpState').textContent='加载失败';
     stage.innerHTML='<div class="empty" role="alert"><p>游戏加载失败，请重试</p><button class="btn btn-main" id="loadRetry">重试</button> <button class="btn btn-glass" id="loadBack">返回列表</button></div>';
     const rb=$('#loadRetry');if(rb)rb.onclick=()=>startGame(game);
     const bk=$('#loadBack');if(bk)bk.onclick=closeGame;

@@ -216,10 +216,10 @@ function makeCtx(game){
     /* 结束：msg 标题, detail 说明, scoreVal 成绩数值（可空）, win 是否胜利 */
     end(msg,detail,scoreVal,win){
       if(ctx.over)return;ctx.over=true;ctx.state(win?'胜利':'结束');
-      let rankNote='';
+      let rankNote='';let prev=null,better=false;
       if(scoreVal!=null&&isFinite(scoreVal)){
-        const prev=bests[game.id];
-        const better=prev==null||(game.lowerBetter?scoreVal<prev:scoreVal>prev);
+        prev=bests[game.id];
+        better=prev==null||(game.lowerBetter?scoreVal<prev:scoreVal>prev);
         if(better){bests[game.id]=scoreVal;store('bests',bests);$('#gpBest').textContent=scoreVal;}
         const rec={id:game.id,score:scoreVal,win:!!win,ts:Date.now()};
         history.unshift(rec);history=history.slice(0,300);store('history',history);
@@ -638,7 +638,7 @@ async function openGame(id){
     if(tab==='home')homeScroll=window.scrollY;
     $('#gamePage').classList.add('on');lockScroll();
     const inner=$('#gamePage .gp-inner');if(inner)inner.scrollTop=0;
-    history.replaceState(null,'','?game='+id);
+    window.history.replaceState(null,'','?game='+id);
     await startGame(game);
     recent=[{slug:id,ts:Date.now()},...recent.map(r=>typeof r==='string'?{slug:r,ts:0}:r).filter(r=>r.slug!==id)].slice(0,8);
     store('recent',recent.map(r=>r.slug));nsStorage.set('recent',recent);
@@ -675,7 +675,7 @@ async function startGame(game){
   }
 }
 function closeGame(){
-  loader.destroy();if(current){current.ctx.destroy();current=null;}history.replaceState(null,'',location.pathname);
+  loader.destroy();if(current){current.ctx.destroy();current=null;}window.history.replaceState(null,'',location.pathname);
   $('#scrim').classList.remove('on');
   $('#gamePage').classList.remove('on');
   unlockScroll();

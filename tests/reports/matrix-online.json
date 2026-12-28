@@ -1,0 +1,17 @@
+{
+ "base": "https://jk1186439-dotcom.github.io/minigame-lab/",
+ "tag": "online",
+ "status": "UNVERIFIED_BROWSER",
+ "reason": "本机 Chromium 经代理隧道访问线上失败 ERR_TUNNEL_CONNECTION_FAILED，无法完成线上浏览器矩阵；不标通过",
+ "curl_sweep": {
+  "urls": 184,
+  "http200": 184,
+  "notfound": 0
+ },
+ "seo_unique": {
+  "title": 60,
+  "description": 60,
+  "canonical": 60
+ },
+ "at": "2026-12-28T17:39:25.082419+00:00"
+}

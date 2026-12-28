@@ -1,0 +1,32 @@
+{
+ "id": "watersort",
+ "slug": "watersort",
+ "title": "水排序",
+ "shortTitle": "水排序",
+ "name": "水排序",
+ "description": "倒水让每支试管只剩一种颜色",
+ "desc": "倒水让每支试管只剩一种颜色",
+ "seoDescription": "在线免费玩水排序小游戏：倒水让每支试管只剩一种颜色。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/watersort.webp",
+ "module": "games/watersort/index.js",
+ "entry": "games/watersort/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "tube",
+ "hue": 185,
+ "how": "点一支试管再点目标试管倒水；只能倒到同色顶层或空试管上。全部同色归一获胜，次数越少越好，可撤销。",
+ "scoreLabel": "次数",
+ "lowerBetter": true
+}

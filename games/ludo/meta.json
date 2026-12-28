@@ -1,0 +1,31 @@
+{
+ "id": "ludo",
+ "slug": "ludo",
+ "title": "飞行棋",
+ "shortTitle": "飞行棋",
+ "name": "飞行棋",
+ "description": "掷骰子与 AI 竞速，踩中对方打回起点（简化版）",
+ "desc": "掷骰子与 AI 竞速，踩中对方打回起点（简化版）",
+ "seoDescription": "在线免费玩飞行棋小游戏：掷骰子与 AI 竞速，踩中对方打回起点（简化版）。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/ludo.webp",
+ "module": "games/ludo/index.js",
+ "entry": "games/ludo/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "flag",
+ "hue": 355,
+ "how": "简化版：你与 AI 各 1 枚棋子，掷骰子沿 28 格赛道前进，掷出 6 再掷一次，踩中对方把它打回起点，先跑完一圈获胜。",
+ "scoreLabel": "格数"
+}

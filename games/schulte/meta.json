@@ -1,0 +1,32 @@
+{
+ "id": "schulte",
+ "slug": "schulte",
+ "title": "舒尔特方格",
+ "shortTitle": "舒尔特方格",
+ "name": "舒尔特方格",
+ "description": "按 1 到 25 顺序点格子，训练专注力",
+ "desc": "按 1 到 25 顺序点格子，训练专注力",
+ "seoDescription": "在线免费玩舒尔特方格小游戏：按 1 到 25 顺序点格子，训练专注力。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/schulte.webp",
+ "module": "games/schulte/index.js",
+ "entry": "games/schulte/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "gridnum",
+ "hue": 205,
+ "how": "点 1 开始计时，依次点到 25，用时越少越好；点错会抖动提示。",
+ "scoreLabel": "秒",
+ "lowerBetter": true
+}

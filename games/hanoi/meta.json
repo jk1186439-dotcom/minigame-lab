@@ -1,0 +1,32 @@
+{
+ "id": "hanoi",
+ "slug": "hanoi",
+ "title": "汉诺塔",
+ "shortTitle": "汉诺塔",
+ "name": "汉诺塔",
+ "description": "把圆盘全部移到另一根柱子，大盘不能压小盘",
+ "desc": "把圆盘全部移到另一根柱子，大盘不能压小盘",
+ "seoDescription": "在线免费玩汉诺塔小游戏：把圆盘全部移到另一根柱子，大盘不能压小盘。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/hanoi.webp",
+ "module": "games/hanoi/index.js",
+ "entry": "games/hanoi/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "hanoi",
+ "hue": 28,
+ "how": "点一根柱子拿起顶部圆盘，再点目标柱子放下；大盘不能压小盘。5 盘最少 31 步。",
+ "scoreLabel": "步数",
+ "lowerBetter": true
+}

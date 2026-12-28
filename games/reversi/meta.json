@@ -1,0 +1,30 @@
+{
+ "id": "reversi",
+ "slug": "reversi",
+ "title": "黑白棋",
+ "shortTitle": "黑白棋",
+ "name": "黑白棋",
+ "description": "夹住对方棋子翻转，终局子多者胜",
+ "desc": "夹住对方棋子翻转，终局子多者胜",
+ "seoDescription": "在线免费玩黑白棋小游戏：夹住对方棋子翻转，终局子多者胜。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/reversi.webp",
+ "module": "games/reversi/index.js",
+ "entry": "games/reversi/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "reversi",
+ "hue": 150,
+ "how": "你执黑，点击提示位置落子，夹在中间的白子全部翻黑；无棋可下自动跳过，终局黑子多获胜。"
+}

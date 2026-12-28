@@ -1,0 +1,30 @@
+{
+ "id": "breakout",
+ "slug": "breakout",
+ "title": "打砖块",
+ "shortTitle": "打砖块",
+ "name": "打砖块",
+ "description": "拖动挡板反弹小球，击碎全部砖块过关",
+ "desc": "拖动挡板反弹小球，击碎全部砖块过关",
+ "seoDescription": "在线免费玩打砖块小游戏：拖动挡板反弹小球，击碎全部砖块过关。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/breakout.webp",
+ "module": "games/breakout/index.js",
+ "entry": "games/breakout/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "brick",
+ "hue": 20,
+ "how": "拖动 / 左右键移动挡板反弹小球击碎砖块，球掉下去扣一条命，共 3 条命。"
+}

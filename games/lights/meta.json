@@ -1,0 +1,32 @@
+{
+ "id": "lights",
+ "slug": "lights",
+ "title": "熄灯挑战",
+ "shortTitle": "熄灯挑战",
+ "name": "熄灯挑战",
+ "description": "点一盏灯会连带周围，全部熄灭获胜",
+ "desc": "点一盏灯会连带周围，全部熄灭获胜",
+ "seoDescription": "在线免费玩熄灯挑战小游戏：点一盏灯会连带周围，全部熄灭获胜。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/lights.webp",
+ "module": "games/lights/index.js",
+ "entry": "games/lights/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "bulb",
+ "hue": 50,
+ "how": "点击格子会切换它和上下左右的亮灭；把所有灯熄灭获胜，步数越少越好。",
+ "scoreLabel": "步数",
+ "lowerBetter": true
+}

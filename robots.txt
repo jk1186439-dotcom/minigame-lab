@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jk1186439-dotcom.github.io/minigame-lab/sitemap.xml

@@ -1,0 +1,31 @@
+{
+ "id": "snake",
+ "slug": "snake",
+ "title": "贪吃蛇",
+ "shortTitle": "贪吃蛇",
+ "name": "贪吃蛇",
+ "description": "滑动或方向键控制小蛇吃食物变长，别撞墙别咬自己",
+ "desc": "滑动或方向键控制小蛇吃食物变长，别撞墙别咬自己",
+ "seoDescription": "在线免费玩贪吃蛇小游戏：滑动或方向键控制小蛇吃食物变长，别撞墙别咬自己。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/snake.webp",
+ "module": "games/snake/index.js",
+ "entry": "games/snake/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "snake",
+ "hue": 145,
+ "how": "滑动屏幕 / 方向键 / 屏幕方向钮转向，吃到食物得分变长，撞墙或咬到自己结束。",
+ "scoreLabel": "长度"
+}

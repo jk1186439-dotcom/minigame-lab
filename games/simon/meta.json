@@ -1,0 +1,31 @@
+{
+ "id": "simon",
+ "slug": "simon",
+ "title": "西蒙记忆",
+ "shortTitle": "西蒙记忆",
+ "name": "西蒙记忆",
+ "description": "记住亮灯顺序并复述，轮次越来越长",
+ "desc": "记住亮灯顺序并复述，轮次越来越长",
+ "seoDescription": "在线免费玩西蒙记忆小游戏：记住亮灯顺序并复述，轮次越来越长。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/simon.webp",
+ "module": "games/simon/index.js",
+ "entry": "games/simon/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "simon",
+ "hue": 120,
+ "how": "观察色块亮起的顺序，然后按相同顺序点击；每过一轮多一步，点错结束。",
+ "scoreLabel": "轮次"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sokoban",
+ "slug": "sokoban",
+ "title": "推箱子",
+ "shortTitle": "推箱子",
+ "name": "推箱子",
+ "description": "把箱子全部推到圆点上，只能推不能拉",
+ "desc": "把箱子全部推到圆点上，只能推不能拉",
+ "seoDescription": "在线免费玩推箱子小游戏：把箱子全部推到圆点上，只能推不能拉。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/sokoban.webp",
+ "module": "games/sokoban/index.js",
+ "entry": "games/sokoban/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "box",
+ "hue": 36,
+ "how": "滑动 / 方向钮 / 方向键移动，推着箱子到圆点（变绿）；箱子只能推不能拉，推到墙角可用撤销。共 3 关，步数越少越好。",
+ "scoreLabel": "步数",
+ "lowerBetter": true
+}

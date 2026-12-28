@@ -1,0 +1,31 @@
+{
+ "id": "blackjack",
+ "slug": "blackjack",
+ "title": "21点",
+ "shortTitle": "21点",
+ "name": "21点",
+ "description": "要牌凑近 21 点别爆，赢庄家",
+ "desc": "要牌凑近 21 点别爆，赢庄家",
+ "seoDescription": "在线免费玩21点小游戏：要牌凑近 21 点别爆，赢庄家。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/blackjack.webp",
+ "module": "games/blackjack/index.js",
+ "entry": "games/blackjack/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "spade",
+ "hue": 130,
+ "how": "你与庄家各两张牌（庄家一张暗牌）。要牌加一张，停牌比大小；超 21 爆牌输，庄家 17 点停牌。初始 100 筹码，每局押 10。",
+ "scoreLabel": "筹码"
+}

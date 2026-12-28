@@ -1,0 +1,31 @@
+{
+ "id": "roulette",
+ "slug": "roulette",
+ "title": "轮盘",
+ "shortTitle": "轮盘",
+ "name": "轮盘",
+ "description": "押红黑或单双，转盘开奖翻倍",
+ "desc": "押红黑或单双，转盘开奖翻倍",
+ "seoDescription": "在线免费玩轮盘小游戏：押红黑或单双，转盘开奖翻倍。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/roulette.webp",
+ "module": "games/roulette/index.js",
+ "entry": "games/roulette/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "roulette",
+ "hue": 350,
+ "how": "选红/黑/单/双下注 10 筹码，转盘开出 0-36（0 为绿，红黑单双都输），猜中得 20；可收手结算。",
+ "scoreLabel": "筹码"
+}

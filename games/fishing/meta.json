@@ -1,0 +1,31 @@
+{
+ "id": "fishing",
+ "slug": "fishing",
+ "title": "钓鱼大师",
+ "shortTitle": "钓鱼大师",
+ "name": "钓鱼大师",
+ "description": "抛竿等鱼咬钩，时机对了钓大鱼",
+ "desc": "抛竿等鱼咬钩，时机对了钓大鱼",
+ "seoDescription": "在线免费玩钓鱼大师小游戏：抛竿等鱼咬钩，时机对了钓大鱼。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/fishing.webp",
+ "module": "games/fishing/index.js",
+ "entry": "games/fishing/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "fish",
+ "hue": 195,
+ "how": "点抛竿后等浮漂下沉出现「!」，立刻收线钓到鱼；太早太晚都跑鱼，共 10 竿比总斤数。",
+ "scoreLabel": "斤"
+}

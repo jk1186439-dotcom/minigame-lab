@@ -1,0 +1,32 @@
+{
+ "id": "maze",
+ "slug": "maze",
+ "title": "迷宫探险",
+ "shortTitle": "迷宫探险",
+ "name": "迷宫探险",
+ "description": "随机生成迷宫，从左上走到右下出口计时",
+ "desc": "随机生成迷宫，从左上走到右下出口计时",
+ "seoDescription": "在线免费玩迷宫探险小游戏：随机生成迷宫，从左上走到右下出口计时。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/maze.webp",
+ "module": "games/maze/index.js",
+ "entry": "games/maze/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "maze",
+ "hue": 215,
+ "how": "滑动 / 方向钮 / 方向键在迷宫里移动，到达右下角绿色出口获胜，用时越少越好。",
+ "scoreLabel": "秒",
+ "lowerBetter": true
+}

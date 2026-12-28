@@ -1,0 +1,30 @@
+{
+ "id": "aim",
+ "slug": "aim",
+ "title": "瞄准训练",
+ "shortTitle": "瞄准训练",
+ "name": "瞄准训练",
+ "description": "30 秒内点中随机出现的靶心",
+ "desc": "30 秒内点中随机出现的靶心",
+ "seoDescription": "在线免费玩瞄准训练小游戏：30 秒内点中随机出现的靶心。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/aim.webp",
+ "module": "games/aim/index.js",
+ "entry": "games/aim/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "target",
+ "hue": 345,
+ "how": "30 秒内点击随机位置出现的靶子，越靠近靶心得分越高，点空不扣分。"
+}

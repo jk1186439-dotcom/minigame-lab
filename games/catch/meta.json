@@ -1,0 +1,30 @@
+{
+ "id": "catch",
+ "slug": "catch",
+ "title": "接水果",
+ "shortTitle": "接水果",
+ "name": "接水果",
+ "description": "移动篮子接住掉落的水果，漏接扣命",
+ "desc": "移动篮子接住掉落的水果，漏接扣命",
+ "seoDescription": "在线免费玩接水果小游戏：移动篮子接住掉落的水果，漏接扣命。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/catch.webp",
+ "module": "games/catch/index.js",
+ "entry": "games/catch/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "fruit",
+ "hue": 350,
+ "how": "左右拖动篮子接水果，接到金色星星加分更多，漏接或接到炸弹扣命，共 3 条命。"
+}

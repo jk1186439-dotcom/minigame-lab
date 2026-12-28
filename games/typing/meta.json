@@ -1,0 +1,30 @@
+{
+ "id": "typing",
+ "slug": "typing",
+ "title": "打字竞速",
+ "shortTitle": "打字竞速",
+ "name": "打字竞速",
+ "description": "照着打出英文句子，测打字速度",
+ "desc": "照着打出英文句子，测打字速度",
+ "seoDescription": "在线免费玩打字竞速小游戏：照着打出英文句子，测打字速度。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/typing.webp",
+ "module": "games/typing/index.js",
+ "entry": "games/typing/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "type",
+ "hue": 225,
+ "how": "在输入框照着打出上方英文句子，打完自动判分并换下一句，60 秒内打对的字符越多分越高。"
+}

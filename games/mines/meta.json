@@ -1,0 +1,31 @@
+{
+ "id": "mines",
+ "slug": "mines",
+ "title": "扫雷",
+ "shortTitle": "扫雷",
+ "name": "扫雷",
+ "description": "根据数字推断地雷位置，全部标出或翻开安全格",
+ "desc": "根据数字推断地雷位置，全部标出或翻开安全格",
+ "seoDescription": "在线免费玩扫雷小游戏：根据数字推断地雷位置，全部标出或翻开安全格。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/mines.webp",
+ "module": "games/mines/index.js",
+ "entry": "games/mines/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "mine",
+ "hue": 210,
+ "how": "点击翻开格子，数字表示周围雷数；长按或开「标记模式」插旗。踩到雷结束，翻开全部安全格获胜。",
+ "scoreLabel": "已翻开"
+}

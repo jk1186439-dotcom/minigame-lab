@@ -1,0 +1,30 @@
+{
+ "id": "bubble",
+ "slug": "bubble",
+ "title": "泡泡龙",
+ "shortTitle": "泡泡龙",
+ "name": "泡泡龙",
+ "description": "瞄准发射泡泡，三连同色消除（简化版）",
+ "desc": "瞄准发射泡泡，三连同色消除（简化版）",
+ "seoDescription": "在线免费玩泡泡龙小游戏：瞄准发射泡泡，三连同色消除（简化版）。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/bubble.webp",
+ "module": "games/bubble/index.js",
+ "entry": "games/bubble/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "bubble",
+ "hue": 185,
+ "how": "简化版：拖动瞄准、松手（或点发射）射出泡泡，三个以上同色相连消除；泡泡压到警戒线结束。"
+}

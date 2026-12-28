@@ -1,0 +1,32 @@
+{
+ "id": "guessnum",
+ "slug": "guessnum",
+ "title": "猜数字",
+ "shortTitle": "猜数字",
+ "name": "猜数字",
+ "description": "1-100 猜数字，根据大小提示缩小范围",
+ "desc": "1-100 猜数字，根据大小提示缩小范围",
+ "seoDescription": "在线免费玩猜数字小游戏：1-100 猜数字，根据大小提示缩小范围。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/guessnum.webp",
+ "module": "games/guessnum/index.js",
+ "entry": "games/guessnum/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "qmark",
+ "hue": 240,
+ "how": "系统想一个 1-100 的数，输入你的猜测，会提示大了还是小了；次数越少越好。",
+ "scoreLabel": "次数",
+ "lowerBetter": true
+}

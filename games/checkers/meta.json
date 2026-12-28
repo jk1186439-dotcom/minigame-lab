@@ -1,0 +1,30 @@
+{
+ "id": "checkers",
+ "slug": "checkers",
+ "title": "国际跳棋",
+ "shortTitle": "国际跳棋",
+ "name": "国际跳棋",
+ "description": "斜走斜吃，跳吃对方棋子（简化规则）",
+ "desc": "斜走斜吃，跳吃对方棋子（简化规则）",
+ "seoDescription": "在线免费玩国际跳棋小游戏：斜走斜吃，跳吃对方棋子（简化规则）。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/checkers.webp",
+ "module": "games/checkers/index.js",
+ "entry": "games/checkers/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "checkers",
+ "hue": 15,
+ "how": "简化规则：你执红在下，点棋子再点斜前方空格移动；斜跳过相邻敌子可吃掉它（可连跳）。吃光对方或对方无路可走获胜。"
+}

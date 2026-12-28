@@ -1,0 +1,31 @@
+{
+ "id": "linklink",
+ "slug": "linklink",
+ "title": "连连看",
+ "shortTitle": "连连看",
+ "name": "连连看",
+ "description": "两个相同图案能用至多两折线连通即可消除",
+ "desc": "两个相同图案能用至多两折线连通即可消除",
+ "seoDescription": "在线免费玩连连看小游戏：两个相同图案能用至多两折线连通即可消除。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/linklink.webp",
+ "module": "games/linklink/index.js",
+ "entry": "games/linklink/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "link",
+ "hue": 330,
+ "how": "点击两个相同图案，若能用不超过两次转折的路径连通（可绕到边框外）即消除；全部消除获胜，可用提示。",
+ "scoreLabel": "剩余"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rhythm",
+ "slug": "rhythm",
+ "title": "节奏大师",
+ "shortTitle": "节奏大师",
+ "name": "节奏大师",
+ "description": "音符落到判定线时点对应轨道",
+ "desc": "音符落到判定线时点对应轨道",
+ "seoDescription": "在线免费玩节奏大师小游戏：音符落到判定线时点对应轨道。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/rhythm.webp",
+ "module": "games/rhythm/index.js",
+ "entry": "games/rhythm/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "music",
+ "hue": 315,
+ "how": "音符落到红线时点对应轨道（或键盘 D F J K），越准分越高，连击有加成；漏掉断连击。"
+}

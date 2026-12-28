@@ -1,0 +1,30 @@
+{
+ "id": "whack",
+ "slug": "whack",
+ "title": "打地鼠",
+ "shortTitle": "打地鼠",
+ "name": "打地鼠",
+ "description": "30 秒内敲中冒头地鼠，别打到炸弹",
+ "desc": "30 秒内敲中冒头地鼠，别打到炸弹",
+ "seoDescription": "在线免费玩打地鼠小游戏：30 秒内敲中冒头地鼠，别打到炸弹。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/whack.webp",
+ "module": "games/whack/index.js",
+ "entry": "games/whack/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "whack",
+ "hue": 30,
+ "how": "30 秒内点击冒头的地鼠得分，打到炸弹扣分并扣时间，漏打不扣分。"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "animals",
+ "slug": "animals",
+ "title": "斗兽棋",
+ "shortTitle": "斗兽棋",
+ "name": "斗兽棋",
+ "description": "兽阶大吃小，鼠能吃象（简化规则对 AI）",
+ "desc": "兽阶大吃小，鼠能吃象（简化规则对 AI）",
+ "seoDescription": "在线免费玩斗兽棋小游戏：兽阶大吃小，鼠能吃象（简化规则对 AI）。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/animals.webp",
+ "module": "games/animals/index.js",
+ "entry": "games/animals/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "paw",
+ "hue": 25,
+ "how": "简化规则：你执蓝，点兽再点上下左右相邻格移动；兽阶 象>狮>虎>豹>狼>狗>猫>鼠，大吃小，但鼠能吃象、象不能吃鼠。先冲进对方兽穴（穴）或吃光对方获胜。",
+ "scoreLabel": "吃子"
+}

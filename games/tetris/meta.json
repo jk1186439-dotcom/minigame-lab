@@ -1,0 +1,30 @@
+{
+ "id": "tetris",
+ "slug": "tetris",
+ "title": "俄罗斯方块",
+ "shortTitle": "俄罗斯方块",
+ "name": "俄罗斯方块",
+ "description": "移动旋转方块凑满整行消除，速度越来越快",
+ "desc": "移动旋转方块凑满整行消除，速度越来越快",
+ "seoDescription": "在线免费玩俄罗斯方块小游戏：移动旋转方块凑满整行消除，速度越来越快。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/tetris.webp",
+ "module": "games/tetris/index.js",
+ "entry": "games/tetris/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "tetris",
+ "hue": 265,
+ "how": "左右移动、旋转、加速下落凑满整行消除得分；方块堆到顶结束。键盘：←→↓ 移动，↑ 旋转，空格直落。"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "slots",
+ "slug": "slots",
+ "title": "老虎机",
+ "shortTitle": "老虎机",
+ "name": "老虎机",
+ "description": "拉杆转三轮，三连大奖两连小奖",
+ "desc": "拉杆转三轮，三连大奖两连小奖",
+ "seoDescription": "在线免费玩老虎机小游戏：拉杆转三轮，三连大奖两连小奖。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/slots.webp",
+ "module": "games/slots/index.js",
+ "entry": "games/slots/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "slot",
+ "hue": 45,
+ "how": "每转押 10 筹码，三连按图案赔付（7 最大），两连 +15；筹码用完结束，也可收手结算。",
+ "scoreLabel": "筹码"
+}

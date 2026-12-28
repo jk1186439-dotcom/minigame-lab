@@ -1,0 +1,30 @@
+{
+ "id": "g2048",
+ "slug": "g2048",
+ "title": "2048",
+ "shortTitle": "2048",
+ "name": "2048",
+ "description": "滑动合并相同数字，冲向 2048",
+ "desc": "滑动合并相同数字，冲向 2048",
+ "seoDescription": "在线免费玩2048小游戏：滑动合并相同数字，冲向 2048。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/g2048.webp",
+ "module": "games/g2048/index.js",
+ "entry": "games/g2048/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "n2048",
+ "hue": 35,
+ "how": "滑动 / 方向键让数字滑动合并，相同数字相加翻倍；凑出 2048 获胜，无路可走结束。"
+}

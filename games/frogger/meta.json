@@ -1,0 +1,30 @@
+{
+ "id": "frogger",
+ "slug": "frogger",
+ "title": "青蛙过河",
+ "shortTitle": "青蛙过河",
+ "name": "青蛙过河",
+ "description": "指挥青蛙躲开车流，安全到达对岸",
+ "desc": "指挥青蛙躲开车流，安全到达对岸",
+ "seoDescription": "在线免费玩青蛙过河小游戏：指挥青蛙躲开车流，安全到达对岸。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/frogger.webp",
+ "module": "games/frogger/index.js",
+ "entry": "games/frogger/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "frog",
+ "hue": 130,
+ "how": "滑动 / 方向钮 / 方向键移动青蛙，躲开来车到达对岸得分，轮次越后车越快，共 3 条命。"
+}

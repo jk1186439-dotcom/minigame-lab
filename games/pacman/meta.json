@@ -1,0 +1,30 @@
+{
+ "id": "pacman",
+ "slug": "pacman",
+ "title": "吃豆人",
+ "shortTitle": "吃豆人",
+ "name": "吃豆人",
+ "description": "吃光迷宫里的豆子，躲开追你的幽灵",
+ "desc": "吃光迷宫里的豆子，躲开追你的幽灵",
+ "seoDescription": "在线免费玩吃豆人小游戏：吃光迷宫里的豆子，躲开追你的幽灵。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/pacman.webp",
+ "module": "games/pacman/index.js",
+ "entry": "games/pacman/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "pac",
+ "hue": 45,
+ "how": "滑动 / 方向键移动，吃光所有豆子获胜；被幽灵抓到扣命，共 3 条命。吃到大力丸可反吃幽灵。"
+}

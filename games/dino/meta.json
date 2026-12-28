@@ -1,0 +1,30 @@
+{
+ "id": "dino",
+ "slug": "dino",
+ "title": "恐龙跑酷",
+ "shortTitle": "恐龙跑酷",
+ "name": "恐龙跑酷",
+ "description": "点击跳跃躲开仙人掌，跑得越远分越高",
+ "desc": "点击跳跃躲开仙人掌，跑得越远分越高",
+ "seoDescription": "在线免费玩恐龙跑酷小游戏：点击跳跃躲开仙人掌，跑得越远分越高。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/dino.webp",
+ "module": "games/dino/index.js",
+ "entry": "games/dino/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "dino",
+ "hue": 160,
+ "how": "点击 / 空格跳跃（可二段跳）躲开仙人掌，速度逐渐加快，撞上结束。"
+}

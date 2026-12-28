@@ -1,0 +1,30 @@
+{
+ "id": "tictactoe",
+ "slug": "tictactoe",
+ "title": "井字棋",
+ "shortTitle": "井字棋",
+ "name": "井字棋",
+ "description": "经典三连棋，挑战不败 AI",
+ "desc": "经典三连棋，挑战不败 AI",
+ "seoDescription": "在线免费玩井字棋小游戏：经典三连棋，挑战不败 AI。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/tictactoe.webp",
+ "module": "games/tictactoe/index.js",
+ "entry": "games/tictactoe/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "ttt",
+ "hue": 205,
+ "how": "你执 X 先行，点击空格落子，先连成三子获胜；AI 用最优策略，争取逼平它。"
+}

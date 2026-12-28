@@ -1,0 +1,32 @@
+{
+ "id": "spotdiff",
+ "slug": "spotdiff",
+ "title": "找不同",
+ "shortTitle": "找不同",
+ "name": "找不同",
+ "description": "上下两图有 5 处不同，全部找出来",
+ "desc": "上下两图有 5 处不同，全部找出来",
+ "seoDescription": "在线免费玩找不同小游戏：上下两图有 5 处不同，全部找出来。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/spotdiff.webp",
+ "module": "games/spotdiff/index.js",
+ "entry": "games/spotdiff/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "eye",
+ "hue": 275,
+ "how": "点下图里与上图不同的地方（颜色变了/形状变了/少了一个），共 5 处；点错 +3 秒，用时越少越好。",
+ "scoreLabel": "秒",
+ "lowerBetter": true
+}

@@ -1,0 +1,30 @@
+{
+ "id": "classify",
+ "slug": "classify",
+ "title": "快速分类",
+ "shortTitle": "快速分类",
+ "name": "快速分类",
+ "description": "60 秒把词语分到食物/动物/交通/颜色",
+ "desc": "60 秒把词语分到食物/动物/交通/颜色",
+ "seoDescription": "在线免费玩快速分类小游戏：60 秒把词语分到食物/动物/交通/颜色。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/classify.webp",
+ "module": "games/classify/index.js",
+ "entry": "games/classify/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "sort",
+ "hue": 110,
+ "how": "60 秒内点类别按钮把词语分类，分对 +20，分错 -10。"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "connect4",
+ "slug": "connect4",
+ "title": "四子棋",
+ "shortTitle": "四子棋",
+ "name": "四子棋",
+ "description": "点击列落子，先横竖斜连成四子获胜",
+ "desc": "点击列落子，先横竖斜连成四子获胜",
+ "seoDescription": "在线免费玩四子棋小游戏：点击列落子，先横竖斜连成四子获胜。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/connect4.webp",
+ "module": "games/connect4/index.js",
+ "entry": "games/connect4/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "c4",
+ "hue": 215,
+ "how": "点击任意一列，棋子落到该列底部；先连成四子（横/竖/斜）获胜，你先行对 AI。"
+}

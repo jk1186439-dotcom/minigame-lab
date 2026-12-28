@@ -1,0 +1,31 @@
+{
+ "id": "highlow",
+ "slug": "highlow",
+ "title": "高低牌",
+ "shortTitle": "高低牌",
+ "name": "高低牌",
+ "description": "猜下一张牌比这张大还是小，连对计分",
+ "desc": "猜下一张牌比这张大还是小，连对计分",
+ "seoDescription": "在线免费玩高低牌小游戏：猜下一张牌比这张大还是小，连对计分。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/highlow.webp",
+ "module": "games/highlow/index.js",
+ "entry": "games/highlow/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "highlow",
+ "hue": 220,
+ "how": "猜下一张牌比当前大还是小（A 最小 K 最大，相同不算错），猜错结束，连对越多分越高。",
+ "scoreLabel": "连对"
+}

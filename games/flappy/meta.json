@@ -1,0 +1,30 @@
+{
+ "id": "flappy",
+ "slug": "flappy",
+ "title": "飞翔小鸟",
+ "shortTitle": "飞翔小鸟",
+ "name": "飞翔小鸟",
+ "description": "点击让小鸟扇翅，穿过管道缝隙得分",
+ "desc": "点击让小鸟扇翅，穿过管道缝隙得分",
+ "seoDescription": "在线免费玩飞翔小鸟小游戏：点击让小鸟扇翅，穿过管道缝隙得分。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/flappy.webp",
+ "module": "games/flappy/index.js",
+ "entry": "games/flappy/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "bird",
+ "hue": 200,
+ "how": "点击屏幕 / 空格让小鸟上飞，穿过一对管道得 1 分，撞管道或地面结束。"
+}

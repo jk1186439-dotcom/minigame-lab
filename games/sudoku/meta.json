@@ -1,0 +1,31 @@
+{
+ "id": "sudoku",
+ "slug": "sudoku",
+ "title": "数独",
+ "shortTitle": "数独",
+ "name": "数独",
+ "description": "每行每列每宫填入 1-9 不重复",
+ "desc": "每行每列每宫填入 1-9 不重复",
+ "seoDescription": "在线免费玩数独小游戏：每行每列每宫填入 1-9 不重复。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/sudoku.webp",
+ "module": "games/sudoku/index.js",
+ "entry": "games/sudoku/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "sudoku",
+ "hue": 250,
+ "how": "先点空格再点下方数字填入（可擦除）；填满且全部正确获胜，点「检查」看错误格。",
+ "scoreLabel": "已填"
+}

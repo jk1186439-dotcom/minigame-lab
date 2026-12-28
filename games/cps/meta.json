@@ -1,0 +1,30 @@
+{
+ "id": "cps",
+ "slug": "cps",
+ "title": "CPS点击",
+ "shortTitle": "CPS点击",
+ "name": "CPS点击",
+ "description": "10 秒内狂点，测每秒点击数",
+ "desc": "10 秒内狂点，测每秒点击数",
+ "seoDescription": "在线免费玩CPS点击小游戏：10 秒内狂点，测每秒点击数。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/cps.webp",
+ "module": "games/cps/index.js",
+ "entry": "games/cps/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "click",
+ "hue": 195,
+ "how": "点开始后在区域内狂点 10 秒，结束后显示总点击与 CPS（次/秒）。"
+}

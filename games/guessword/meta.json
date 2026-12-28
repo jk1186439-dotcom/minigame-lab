@@ -1,0 +1,30 @@
+{
+ "id": "guessword",
+ "slug": "guessword",
+ "title": "猜单词",
+ "shortTitle": "猜单词",
+ "name": "猜单词",
+ "description": "看中文提示猜英文单词，字母逐个填",
+ "desc": "看中文提示猜英文单词，字母逐个填",
+ "seoDescription": "在线免费玩猜单词小游戏：看中文提示猜英文单词，字母逐个填。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/guessword.webp",
+ "module": "games/guessword/index.js",
+ "entry": "games/guessword/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "word",
+ "hue": 170,
+ "how": "根据中文提示和字母格猜英文单词，点字母键盘填入；猜错扣一条命，共 6 条命，猜对得分下一题。"
+}

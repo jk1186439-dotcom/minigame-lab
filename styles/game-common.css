@@ -1,0 +1,21 @@
+/* 通用游戏/a11y/反馈样式 */
+button,.gcard,.row,.chip,.recent-chip{-webkit-tap-highlight-color:transparent}
+button:active,.gcard:active,.row:active{transform:scale(.98)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.gcard:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#stage button,.pad button{min-width:44px;min-height:44px}
+.fav-btn{min-width:44px;min-height:44px}
+.new-badge.played{background:#94a3b8;opacity:.75}
+.score-pop{animation:scorePop .28s var(--spring)}
+@keyframes scorePop{40%{transform:scale(1.35);color:var(--price)}}
+.op-hint{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:5;background:var(--toast-bg);color:#fff;padding:6px 14px;border-radius:999px;font-size:12.5px;pointer-events:none;transition:opacity .5s}
+.op-hint.fade{opacity:0}
+#stage{position:relative}
+.skel-game{min-height:280px;display:grid;place-items:center;color:var(--muted)}
+@media (prefers-reduced-motion: reduce){
+  .glow{animation:none!important;display:none}
+  .glass{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:var(--card2)}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+html[data-motion="eco"] .glow,html.lowfps .glow{animation:none!important;display:none}
+html[data-motion="eco"] .glass,html.lowfps .glass{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}

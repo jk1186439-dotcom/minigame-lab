@@ -1,0 +1,31 @@
+{
+ "id": "rps",
+ "slug": "rps",
+ "title": "石头剪刀布",
+ "shortTitle": "石头剪刀布",
+ "name": "石头剪刀布",
+ "description": "与电脑猜拳，先赢 5 局获胜",
+ "desc": "与电脑猜拳，先赢 5 局获胜",
+ "seoDescription": "在线免费玩石头剪刀布小游戏：与电脑猜拳，先赢 5 局获胜。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/rps.webp",
+ "module": "games/rps/index.js",
+ "entry": "games/rps/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "rps",
+ "hue": 40,
+ "how": "点石头/剪刀/布出拳，石头赢剪刀、剪刀赢布、布赢石头；先赢满 5 局获胜。",
+ "scoreLabel": "胜局"
+}

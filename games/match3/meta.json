@@ -1,0 +1,31 @@
+{
+ "id": "match3",
+ "slug": "match3",
+ "title": "三消乐",
+ "shortTitle": "三消乐",
+ "name": "三消乐",
+ "description": "交换相邻宝石，三连同色消除得分",
+ "desc": "交换相邻宝石，三连同色消除得分",
+ "seoDescription": "在线免费玩三消乐小游戏：交换相邻宝石，三连同色消除得分。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/match3.webp",
+ "module": "games/match3/index.js",
+ "entry": "games/match3/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "gem",
+ "hue": 285,
+ "how": "点一个宝石再点相邻宝石交换，三个以上同色连成线消除得分并连锁下落；30 步内尽量高分。",
+ "scoreLabel": "步数剩余"
+}

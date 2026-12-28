@@ -1,0 +1,31 @@
+{
+ "id": "color",
+ "slug": "color",
+ "title": "颜色辨别",
+ "shortTitle": "颜色辨别",
+ "name": "颜色辨别",
+ "description": "找出颜色不同的那块，关卡越来越难",
+ "desc": "找出颜色不同的那块，关卡越来越难",
+ "seoDescription": "在线免费玩颜色辨别小游戏：找出颜色不同的那块，关卡越来越难。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/color.webp",
+ "module": "games/color/index.js",
+ "entry": "games/color/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "palette",
+ "hue": 310,
+ "how": "点击颜色与众不同的色块过关，色差越来越小、格子越来越多；点错扣一条命，共 3 条命。",
+ "scoreLabel": "关卡"
+}

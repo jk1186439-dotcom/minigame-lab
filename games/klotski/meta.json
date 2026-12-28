@@ -1,0 +1,32 @@
+{
+ "id": "klotski",
+ "slug": "klotski",
+ "title": "数字华容道",
+ "shortTitle": "数字华容道",
+ "name": "数字华容道",
+ "description": "滑动数字块按 1-15 顺序排好",
+ "desc": "滑动数字块按 1-15 顺序排好",
+ "seoDescription": "在线免费玩数字华容道小游戏：滑动数字块按 1-15 顺序排好。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/klotski.webp",
+ "module": "games/klotski/index.js",
+ "entry": "games/klotski/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "slide",
+ "hue": 175,
+ "how": "点击空格相邻的数字块滑动，把 1-15 按顺序排好获胜，步数越少越好。",
+ "scoreLabel": "步数",
+ "lowerBetter": true
+}

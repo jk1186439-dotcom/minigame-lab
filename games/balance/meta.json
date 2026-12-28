@@ -1,0 +1,31 @@
+{
+ "id": "balance",
+ "slug": "balance",
+ "title": "平衡小球",
+ "shortTitle": "平衡小球",
+ "name": "平衡小球",
+ "description": "倾斜木板保持小球不掉，坚持越久分越高",
+ "desc": "倾斜木板保持小球不掉，坚持越久分越高",
+ "seoDescription": "在线免费玩平衡小球小游戏：倾斜木板保持小球不掉，坚持越久分越高。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/balance.webp",
+ "module": "games/balance/index.js",
+ "entry": "games/balance/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "balance",
+ "hue": 170,
+ "how": "左右拖动倾斜木板（或左右方向键）让小球留在板上，小球会自己滚动；掉下去结束，坚持秒数计分。",
+ "scoreLabel": "秒"
+}

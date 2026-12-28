@@ -1,0 +1,30 @@
+{
+ "id": "pong",
+ "slug": "pong",
+ "title": "乒乓对决",
+ "shortTitle": "乒乓对决",
+ "name": "乒乓对决",
+ "description": "上下拖动球拍与电脑对打，先到 7 分获胜",
+ "desc": "上下拖动球拍与电脑对打，先到 7 分获胜",
+ "seoDescription": "在线免费玩乒乓对决小游戏：上下拖动球拍与电脑对打，先到 7 分获胜。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/pong.webp",
+ "module": "games/pong/index.js",
+ "entry": "games/pong/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "pong",
+ "hue": 190,
+ "how": "上下拖动左侧球拍（或 ↑↓ 键）把球打回去，先得 7 分获胜。"
+}

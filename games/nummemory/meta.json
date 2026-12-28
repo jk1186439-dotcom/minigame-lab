@@ -1,0 +1,31 @@
+{
+ "id": "nummemory",
+ "slug": "nummemory",
+ "title": "数字记忆",
+ "shortTitle": "数字记忆",
+ "name": "数字记忆",
+ "description": "记住闪现的数字串并复现，位数递增",
+ "desc": "记住闪现的数字串并复现，位数递增",
+ "seoDescription": "在线免费玩数字记忆小游戏：记住闪现的数字串并复现，位数递增。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/nummemory.webp",
+ "module": "games/nummemory/index.js",
+ "entry": "games/nummemory/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "numseq",
+ "hue": 250,
+ "how": "记住闪现的数字串，消失后用键盘复现；记对加一位，记错结束，最多 12 位。",
+ "scoreLabel": "位数"
+}

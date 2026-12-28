@@ -1,0 +1,32 @@
+{
+ "id": "memory",
+ "slug": "memory",
+ "title": "翻牌记忆",
+ "shortTitle": "翻牌记忆",
+ "name": "翻牌记忆",
+ "description": "翻开两张相同的牌配对，步数越少越好",
+ "desc": "翻开两张相同的牌配对，步数越少越好",
+ "seoDescription": "在线免费玩翻牌记忆小游戏：翻开两张相同的牌配对，步数越少越好。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/memory.webp",
+ "module": "games/memory/index.js",
+ "entry": "games/memory/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "cards",
+ "hue": 300,
+ "how": "点击翻牌，两张图案相同即配对成功；全部配对完成，步数越少成绩越好。",
+ "scoreLabel": "步数",
+ "lowerBetter": true
+}

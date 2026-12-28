@@ -1,0 +1,30 @@
+{
+ "id": "dodge",
+ "slug": "dodge",
+ "title": "躲避陨石",
+ "shortTitle": "躲避陨石",
+ "name": "躲避陨石",
+ "description": "拖动飞船躲开陨石雨，活得越久分越高",
+ "desc": "拖动飞船躲开陨石雨，活得越久分越高",
+ "seoDescription": "在线免费玩躲避陨石小游戏：拖动飞船躲开陨石雨，活得越久分越高。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/dodge.webp",
+ "module": "games/dodge/index.js",
+ "entry": "games/dodge/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "meteor",
+ "hue": 255,
+ "how": "拖动飞船躲避下落的陨石（可吃星星加分），被击中扣命，共 3 条命；陨石越来越密。"
+}

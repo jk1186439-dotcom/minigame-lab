@@ -1,0 +1,30 @@
+{
+ "id": "math",
+ "slug": "math",
+ "title": "口算挑战",
+ "shortTitle": "口算挑战",
+ "name": "口算挑战",
+ "description": "60 秒口算加减乘除，答对得分",
+ "desc": "60 秒口算加减乘除，答对得分",
+ "seoDescription": "在线免费玩口算挑战小游戏：60 秒口算加减乘除，答对得分。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/math.webp",
+ "module": "games/math/index.js",
+ "entry": "games/math/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "calc",
+ "hue": 100,
+ "how": "60 秒内在下方键盘输入答案并确认，答对 +10 分，答错扣 3 秒；题目越来越难。"
+}

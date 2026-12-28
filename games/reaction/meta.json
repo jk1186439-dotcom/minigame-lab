@@ -1,0 +1,32 @@
+{
+ "id": "reaction",
+ "slug": "reaction",
+ "title": "反应速度",
+ "shortTitle": "反应速度",
+ "name": "反应速度",
+ "description": "等屏幕变绿立刻点击，测毫秒反应",
+ "desc": "等屏幕变绿立刻点击，测毫秒反应",
+ "seoDescription": "在线免费玩反应速度小游戏：等屏幕变绿立刻点击，测毫秒反应。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/reaction.webp",
+ "module": "games/reaction/index.js",
+ "entry": "games/reaction/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "bolt",
+ "hue": 55,
+ "how": "点开始后等区域变绿，立刻点击测反应毫秒；提前点算犯规。共测 5 次取平均，越小越好。",
+ "scoreLabel": "毫秒",
+ "lowerBetter": true
+}

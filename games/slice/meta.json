@@ -1,0 +1,30 @@
+{
+ "id": "slice",
+ "slug": "slice",
+ "title": "切水果",
+ "shortTitle": "切水果",
+ "name": "切水果",
+ "description": "滑动切开抛起的水果，千万别切到炸弹",
+ "desc": "滑动切开抛起的水果，千万别切到炸弹",
+ "seoDescription": "在线免费玩切水果小游戏：滑动切开抛起的水果，千万别切到炸弹。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/slice.webp",
+ "module": "games/slice/index.js",
+ "entry": "games/slice/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "slice",
+ "hue": 95,
+ "how": "手指滑动切水果，切中 +10；切到炸弹或漏切扣命，共 3 条命。"
+}

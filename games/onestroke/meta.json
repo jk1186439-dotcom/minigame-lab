@@ -1,0 +1,31 @@
+{
+ "id": "onestroke",
+ "slug": "onestroke",
+ "title": "一笔画",
+ "shortTitle": "一笔画",
+ "name": "一笔画",
+ "description": "一笔连通所有边，每条边只能走一次",
+ "desc": "一笔连通所有边，每条边只能走一次",
+ "seoDescription": "在线免费玩一笔画小游戏：一笔连通所有边，每条边只能走一次。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "益智",
+  "经典"
+ ],
+ "category": "puzzle",
+ "cat": "puzzle",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/onestroke.webp",
+ "module": "games/onestroke/index.js",
+ "entry": "games/onestroke/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "stroke",
+ "hue": 150,
+ "how": "点一个点开始，再依次点相连的点，连通全部边获胜；边不能重复，走进死胡同可撤销。共 3 关。",
+ "scoreLabel": "连边"
+}

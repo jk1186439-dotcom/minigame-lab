@@ -1,0 +1,30 @@
+{
+ "id": "shooter",
+ "slug": "shooter",
+ "title": "太空射击",
+ "shortTitle": "太空射击",
+ "name": "太空射击",
+ "description": "驾驶战机击落敌机，躲开弹幕活下去",
+ "desc": "驾驶战机击落敌机，躲开弹幕活下去",
+ "seoDescription": "在线免费玩太空射击小游戏：驾驶战机击落敌机，躲开弹幕活下去。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/shooter.webp",
+ "module": "games/shooter/index.js",
+ "entry": "games/shooter/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "rocket",
+ "hue": 230,
+ "how": "拖动战机移动（自动开火），击落敌机得分，被敌机或子弹击中扣命，共 3 条命。"
+}

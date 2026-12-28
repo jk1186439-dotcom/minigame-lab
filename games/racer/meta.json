@@ -1,0 +1,30 @@
+{
+ "id": "racer",
+ "slug": "racer",
+ "title": "赛车变道",
+ "shortTitle": "赛车变道",
+ "name": "赛车变道",
+ "description": "左右变道超车，躲开前方车辆",
+ "desc": "左右变道超车，躲开前方车辆",
+ "seoDescription": "在线免费玩赛车变道小游戏：左右变道超车，躲开前方车辆。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/racer.webp",
+ "module": "games/racer/index.js",
+ "entry": "games/racer/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "car",
+ "hue": 0,
+ "how": "点击左右半屏 / ←→ 键变道，躲开来车，超一辆得 1 分，撞车结束，速度越来越快。"
+}

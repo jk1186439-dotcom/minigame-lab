@@ -1,0 +1,31 @@
+{
+ "id": "stack",
+ "slug": "stack",
+ "title": "叠塔",
+ "shortTitle": "叠塔",
+ "name": "叠塔",
+ "description": "点击放下方块，叠得越高越稳",
+ "desc": "点击放下方块，叠得越高越稳",
+ "seoDescription": "在线免费玩叠塔小游戏：点击放下方块，叠得越高越稳。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "反应",
+  "经典"
+ ],
+ "category": "reflex",
+ "cat": "reflex",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/stack.webp",
+ "module": "games/stack/index.js",
+ "entry": "games/stack/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "tower",
+ "hue": 25,
+ "how": "方块左右移动时点击放下，与下层重叠部分保留、悬空部分切掉；完全错开结束，叠得越高分越高。",
+ "scoreLabel": "层数"
+}

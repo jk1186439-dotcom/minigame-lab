@@ -1,0 +1,31 @@
+{
+ "id": "dice",
+ "slug": "dice",
+ "title": "骰子比大小",
+ "shortTitle": "骰子比大小",
+ "name": "骰子比大小",
+ "description": "掷两颗骰子与电脑比点数，先赢 5 局",
+ "desc": "掷两颗骰子与电脑比点数，先赢 5 局",
+ "seoDescription": "在线免费玩骰子比大小小游戏：掷两颗骰子与电脑比点数，先赢 5 局。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "棋牌",
+  "经典"
+ ],
+ "category": "board",
+ "cat": "board",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/dice.webp",
+ "module": "games/dice/index.js",
+ "entry": "games/dice/",
+ "isNew": false,
+ "addedAt": "2026-12-01",
+ "estimatedPlaySeconds": 120,
+ "icon": "dice",
+ "hue": 355,
+ "how": "点「掷骰子」你与电脑各掷两颗，比总点数大小，平局重掷；先赢 5 局获胜。",
+ "scoreLabel": "胜局"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "jump",
+ "slug": "jump",
+ "title": "跳一跳",
+ "shortTitle": "跳一跳",
+ "name": "跳一跳",
+ "description": "按住蓄力跳到下一个台子，正中靶心双倍分",
+ "desc": "按住蓄力跳到下一个台子，正中靶心双倍分",
+ "seoDescription": "在线免费玩跳一跳小游戏：按住蓄力跳到下一个台子，正中靶心双倍分。支持键盘和触摸操作，无需下载。",
+ "tags": [
+  "街机",
+  "经典"
+ ],
+ "category": "arcade",
+ "cat": "arcade",
+ "difficulty": "easy",
+ "controls": [
+  "触摸",
+  "键盘"
+ ],
+ "cover": "assets/covers/jump.webp",
+ "module": "games/jump/index.js",
+ "entry": "games/jump/",
+ "isNew": true,
+ "addedAt": "2026-12-28",
+ "estimatedPlaySeconds": 120,
+ "icon": "jump",
+ "hue": 32,
+ "how": "按住屏幕蓄力、松手起跳（空格也可以），落到台子上得分，落在正中心 +2，掉下去结束。"
+}

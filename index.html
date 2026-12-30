@@ -54,6 +54,8 @@
     <div class="gp-top">
       <button class="icon-btn" id="gpBack" aria-label="返回"></button>
       <div class="gp-title" id="gpTitle" tabindex="-1"></div>
+      <button class="icon-btn" id="gpSound" aria-label="音效开关"></button>
+      <button class="icon-btn" id="gpFull" aria-label="全屏"></button>
       <button class="icon-btn fav-btn" id="gpFav" aria-label="收藏" style="width:44px;height:44px;margin:0"></button>
     </div>
     <div class="scorebar">
@@ -153,7 +155,13 @@ gridnum:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9.3 4v16M14.
 music:'<path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.8"/><circle cx="16.5" cy="15" r="2.8"/>',
 balance:'<path d="M12 4v10M4 8h16M4 8l-2 5a3.5 3.5 0 0 0 4 0zM20 8l-2 5a3.5 3.5 0 0 0 4 0zM8 20h8"/>',
 numseq:'<path d="M6 4v16M4 8l2-4 2 4M12 8a2.4 2.4 0 1 1 4.8 0c0 2-4.8 2.6-4.8 5h4.8M20 20V9"/>',
-sort:'<path d="M4 6h11M4 12h7M4 18h13M16 15.5l2 2 3.5-4"/>'
+sort:'<path d="M4 6h11M4 12h7M4 18h13M16 15.5l2 2 3.5-4"/>',
+volume:'<path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>',
+volumeX:'<path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path d="M15.5 9.5l5 5M20.5 9.5l-5 5"/>',
+expand:'<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+download:'<path d="M12 4v11M7 11l5 5 5-5M4.5 20h15"/>',
+upload:'<path d="M12 15V4M7 8l5-5 5 5M4.5 20h15"/>',
+clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'
 };
 function icon(name,size,fill){size=size||20;return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="'+(fill?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(P[name]||P.pad)+'</svg>';}
 /* ============ 工具 ============ */
@@ -169,6 +177,37 @@ if(!history.length&&Object.keys(bests).length&&!store('migrated')){
   history=Object.entries(bests).map(([id,score])=>({id,score,win:null,ts:Date.now(),legacy:true}));
   store('history',history);store('migrated',true);}
 let playedSet=new Set(nsStorage.get('played',[]));let hapticOn=store('haptic')!==false;
+let playtime=store('playtime')||{};let soundOn=store('sound')!==false;
+let statusFilter=store('statusFilter')||'all',sortBy=store('sortBy')||'default';
+/* 音效：WebAudio 合成短音，无音频文件；关闭后完全静默 */
+let audioCtx=null;
+function beep(freq,dur,delay,type){if(!soundOn)return;
+  try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
+    if(audioCtx.state==='suspended')audioCtx.resume();
+    const t=audioCtx.currentTime+(delay||0),o=audioCtx.createOscillator(),g=audioCtx.createGain();
+    o.type=type||'sine';o.frequency.value=freq;
+    g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.12,t+0.015);
+    g.gain.exponentialRampToValueAtTime(0.0001,t+(dur||0.12));
+    o.connect(g).connect(audioCtx.destination);o.start(t);o.stop(t+(dur||0.12)+0.03);
+  }catch(e){}}
+function sfx(kind){if(kind==='fav'){beep(880,.1,0);beep(1318,.14,.07);}
+  else if(kind==='unfav')beep(520,.1,0);
+  else if(kind==='win'){[659,784,988,1319].forEach((f,i)=>beep(f,.16,i*.09,'triangle'));}
+  else if(kind==='lose'){[392,330,262].forEach((f,i)=>beep(f,.18,i*.11,'triangle'));}
+  else if(kind==='open')beep(587,.08,0);}
+function fmtDur(sec){sec=Math.max(0,Math.round(sec||0));
+  if(sec<60)return sec+'秒';const m=Math.floor(sec/60);
+  if(m<60)return m+'分'+(sec%60?String(sec%60).padStart(2,'0')+'秒':'');
+  return Math.floor(m/60)+'小时'+(m%60?String(m%60).padStart(2,'0')+'分':'');}
+function totalPlaytime(){return Object.values(playtime).reduce((a,b)=>a+(+b||0),0);}
+/* 游玩时长：进入游戏计时，离开/重开/切后台时结算落盘 */
+let sessionGameId=null,sessionStart=0;
+function flushPlaytime(){if(!sessionGameId||!sessionStart)return;
+  const sec=(Date.now()-sessionStart)/1000;sessionStart=Date.now();
+  if(sec>0.2){playtime[sessionGameId]=Math.round(((playtime[sessionGameId]||0)+sec)*10)/10;
+    store('playtime',playtime);}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)flushPlaytime();else if(sessionGameId)sessionStart=Date.now();});
+addEventListener('pagehide',flushPlaytime);
 function vibrate(ms){if(hapticOn&&navigator.vibrate)try{navigator.vibrate(ms||12);}catch(e){}}
 /* toast 排队 */
 const toastQ=[];let toastBusy=false;
@@ -228,7 +267,7 @@ function makeCtx(game){
           (better&&prev!=null?'新纪录！':rank===1?'本局登顶本地榜！':'本局排名第 '+rank+' 名')+
           '</b>（本地排行榜）';
       }
-      vibrate(win?[15,40,15]:30);
+      vibrate(win?[15,40,15]:30);sfx(win?'win':'lose');
       const tip=win?'漂亮！再来一局冲更高分':(scoreVal!=null&&prev!=null&&!better?'差一点破纪录，再试一次':'这次坚持下来了，再试一次会更好');
       showDialog(win?'trophy':'pad',msg,detail+rankNote+'<br><span style="color:var(--muted)">'+tip+'</span>');
     },
@@ -380,7 +419,7 @@ function gameCard(g,i){
 function toggleFav(g,btn){
   const on=favs.includes(g.id);
   favs=on?favs.filter(f=>f!==g.id):[...favs,g.id];
-  store('favs',favs);vibrate(on?8:14);
+  store('favs',favs);vibrate(on?8:14);sfx(on?'unfav':'fav');
   if(btn){btn.classList.toggle('on',!on);btn.innerHTML=favBtnHtml(g);
     if(!on){btn.classList.remove('pop');void btn.offsetWidth;btn.classList.add('pop');
       if(document.documentElement.dataset.motion==='cool'||document.documentElement.dataset.motion==='standard')
@@ -393,13 +432,35 @@ function toggleFav(g,btn){
   if(tab==='favs')renderFavs();
   if(current&&current.game.id===g.id)syncGpFav();
 }
+const STATUS_FILTERS=[['all','全部状态'],['unplayed','未玩过'],['played','已玩过'],['best','有最佳成绩'],['fav','已收藏'],['new','新游戏']];
+const SORTS=[['default','默认排序'],['name','按名称'],['newest','最新加入'],['best','最佳优先'],['recent','最近玩过'],['playtime','玩得最久']];
 function filteredGames(){
-  let list=GAMES;
+  let list=GAMES.slice();
   if(chipCat==='fav')list=list.filter(g=>favs.includes(g.id));
   else if(chipCat!=='all')list=list.filter(g=>g.cat===chipCat);
+  if(statusFilter==='unplayed')list=list.filter(g=>!playedSet.has(g.id)&&!(stats.played[g.id]>0));
+  else if(statusFilter==='played')list=list.filter(g=>playedSet.has(g.id)||stats.played[g.id]>0);
+  else if(statusFilter==='best')list=list.filter(g=>bests[g.id]!=null);
+  else if(statusFilter==='fav')list=list.filter(g=>favs.includes(g.id));
+  else if(statusFilter==='new')list=list.filter(g=>g.isNew);
   if(query){const q=query.toLowerCase();
     list=list.filter(g=>g.name.includes(q)||g.desc.includes(q)||g.id.includes(q)||CATS[g.cat].includes(q));}
+  if(sortBy==='name')list.sort((a,b)=>a.name.localeCompare(b.name,'zh-Hans-CN'));
+  else if(sortBy==='newest')list.sort((a,b)=>String(b.addedAt||'').localeCompare(String(a.addedAt||'')));
+  else if(sortBy==='best')list.sort((a,b)=>(bests[b.id]!=null)-(bests[a.id]!=null));
+  else if(sortBy==='recent'){const order=recent.map(r=>typeof r==='string'?r:r.slug);
+    list.sort((a,b)=>{const ia=order.indexOf(a.id),ib=order.indexOf(b.id);
+      return (ia<0?999:ia)-(ib<0?999:ib);});}
+  else if(sortBy==='playtime')list.sort((a,b)=>(playtime[b.id]||0)-(playtime[a.id]||0));
   return list;
+}
+function toolRow(label,items,current,onPick){
+  const row=h('div','tool-row');
+  row.appendChild(h('span','tool-label',label));
+  items.forEach(([v,t])=>{const b=h('button','tool-chip'+(v===current?' on':''),t);
+    b.dataset.v=v;b.setAttribute('aria-pressed',v===current?'true':'false');
+    b.onclick=()=>{vibrate(7);onPick(v);};row.appendChild(b);});
+  return row;
 }
 function emptyHtml(text,btnText){
   return '<div class="empty glass"><div class="eic">'+icon('pad',52)+'</div><p>'+text+'</p>'+
@@ -412,7 +473,7 @@ function renderHome(skeleton){
     for(let i=0;i<6;i++)grid.appendChild(h('div','skel'));
     page.appendChild(grid);return;
   }
-  if(!query&&chipCat==='all'){
+  if(!query&&chipCat==='all'&&statusFilter==='all'){
     const hero=h('div','hero fade-up');
     hero.innerHTML='<h2>60 款小游戏，点开就玩</h2>'+
       '<p>街机、益智、棋牌、反应四类全覆盖，本批新增 20 款带「新」标。成绩自动进本地排行榜。</p>'+
@@ -425,7 +486,7 @@ function renderHome(skeleton){
       const g=GAMES[rnd(0,GAMES.length-1)];
       toast('随机来一局：'+g.name,'dice');openGame(g.id);};
   }
-  if(recent.length&&!query&&chipCat==='all'){
+  if(recent.length&&!query&&chipCat==='all'&&statusFilter==='all'){
     page.appendChild(h('div','sec-title','继续玩'));
     const row=h('div','recent-row');
     recent.slice(0,8).map(r=>byId(typeof r==='string'?r:r.slug)).filter(Boolean).forEach(g=>{
@@ -434,6 +495,8 @@ function renderHome(skeleton){
       c.onclick=()=>openGame(g.id);row.appendChild(c);});
     page.appendChild(row);
   }
+  page.appendChild(toolRow('筛选',STATUS_FILTERS,statusFilter,v=>{statusFilter=v;store('statusFilter',v);renderHome(false);}));
+  page.appendChild(toolRow('排序',SORTS,sortBy,v=>{sortBy=v;store('sortBy',v);renderHome(false);}));
   const list=filteredGames();
   const title=query?'搜索结果':chipCat==='all'?'全部游戏':chipCat==='fav'?'我的收藏':CATS[chipCat];
   page.appendChild(h('div','sec-title',title+'<small>'+list.length+' 款 · 点开直接玩</small>'));
@@ -442,7 +505,7 @@ function renderHome(skeleton){
       query?'清除搜索':'去首页');
     const b=page.querySelector('[data-empty-btn]');
     if(b)b.onclick=()=>{if(query)$('#clearSearch').onclick();
-      else{chipCat='all';$$('.chip').forEach(c=>c.classList.toggle('on',c.dataset.chip==='all'));
+      else{chipCat='all';statusFilter='all';store('statusFilter',statusFilter);$$('.chip').forEach(c=>c.classList.toggle('on',c.dataset.chip==='all'));
         moveChipSlider();renderHome(false);}};
     return;
   }
@@ -562,7 +625,8 @@ function renderMe(){
     '<div class="stat glass"><b class="num">'+favs.length+'</b><span>收藏</span></div>'+
     '<div class="stat glass"><b class="num">'+achievement()+'</b><span>成就分</span></div>'+
     '<div class="stat glass"><b class="num">'+history.length+'</b><span>成绩记录</span></div>'+
-    '<div class="stat glass"><b class="num">60</b><span>游戏总数</span></div>';
+    '<div class="stat glass"><b class="num">60</b><span>游戏总数</span></div>'+
+    '<div class="stat glass"><b class="num" style="font-size:19px;padding-top:4px">'+fmtDur(totalPlaytime())+'</b><span>总游玩时长</span></div>';
   page.appendChild(sg);
   page.appendChild(h('div','sec-title','外观与动效'));
   const card=h('div','set-card glass');
@@ -576,7 +640,9 @@ function renderMe(){
     '<div class="seg" id="segMotion">'+[['off','关闭'],['eco','省电'],['standard','标准'],['cool','炫酷']]
       .map(([v,t])=>'<button data-v="'+v+'" class="'+(motion===v?'on':'')+'">'+t+'</button>').join('')+'</div></div>'+
     '<div class="set-row"><div class="sl">触感反馈<small>收藏、切换等关键操作轻震</small></div>'+
-    '<button class="switch'+(hapticOn?' on':'')+'" id="hapticSwitch" aria-label="触感开关"></button></div>';
+    '<button class="switch'+(hapticOn?' on':'')+'" id="hapticSwitch" aria-label="触感开关"></button></div>'+
+    '<div class="set-row"><div class="sl">音效<small>收藏、胜负等关键操作合成提示音</small></div>'+
+    '<button class="switch'+(soundOn?' on':'')+'" id="soundSwitch" aria-label="音效开关"></button></div>';
   page.appendChild(card);
   card.querySelectorAll('#segTheme button').forEach(b=>b.onclick=()=>{setTheme(b.dataset.v);renderMe();});
   card.querySelectorAll('#segMotion button').forEach(b=>b.onclick=()=>{
@@ -586,19 +652,92 @@ function renderMe(){
   card.querySelector('#hapticSwitch').onclick=e=>{hapticOn=!hapticOn;
     store('haptic',hapticOn);e.currentTarget.classList.toggle('on',hapticOn);
     if(hapticOn)vibrate(14);};
+  card.querySelector('#soundSwitch').onclick=e=>{setSound(!soundOn);
+    e.currentTarget.classList.toggle('on',soundOn);if(soundOn)sfx('fav');};
+  page.appendChild(h('div','sec-title','游玩时长<small>总计 '+fmtDur(totalPlaytime())+' · 本机记录</small>'));
+  const topTime=Object.entries(playtime).filter(([id,sec])=>byId(id)&&sec>0)
+    .sort((a,b)=>b[1]-a[1]).slice(0,5);
+  if(!topTime.length){
+    page.appendChild(h('div','set-card glass','<div class="set-row"><div class="sl">还没有时长记录<small>打开任意游戏游玩后自动累计，离开时结算</small></div>'+icon('clock',20)+'</div>'));
+  }else topTime.forEach(([id,sec],i)=>{const g=byId(id);
+    const row=h('button','rank-row glass',
+      '<span class="rank-no m'+(i+1)+'">'+(i+1)+'</span>'+
+      '<span class="rank-main"><b>'+g.name+'</b><span>累计游玩</span></span>'+
+      '<span class="rank-score num">'+fmtDur(sec)+'</span>');
+    row.onclick=()=>openGame(id);page.appendChild(row);});
   page.appendChild(h('div','sec-title','数据'));
   const card2=h('div','set-card glass');
-  card2.innerHTML='<div class="set-row"><div class="sl">清除全部数据<small>收藏、最佳成绩、本地排行榜、统计、偏好</small></div>'+
+  card2.innerHTML='<div class="set-row"><div class="sl">导出数据<small>收藏、成绩、排行、时长打包为 JSON 备份</small></div>'+
+    '<button class="btn btn-main btn-sm" id="exportData" style="min-height:44px">'+icon('download',15)+'导出</button></div>'+
+    '<div class="set-row"><div class="sl">导入数据<small>从本工坊导出的 JSON 恢复，会覆盖当前数据</small></div>'+
+    '<button class="btn btn-glass btn-sm" id="importData" style="min-height:44px">'+icon('upload',15)+'导入</button>'+
+    '<input type="file" id="importFile" accept="application/json,.json" style="display:none" aria-label="选择备份文件"></div>'+
+    '<div class="set-row"><div class="sl">清除全部数据<small>收藏、最佳成绩、本地排行榜、统计、偏好</small></div>'+
     '<button class="btn btn-danger btn-sm" id="clearData">清除</button></div>'+
     '<div class="set-row"><div class="sl">关于<small>小游戏工坊 MiniGameLab · 60 款不重复</small></div>'+
     '<span style="color:var(--muted);font-size:12.5px">v2.0</span></div>';
   page.appendChild(card2);
+  card2.querySelector('#exportData').onclick=exportData;
+  const importFile=card2.querySelector('#importFile');
+  card2.querySelector('#importData').onclick=()=>importFile.click();
+  importFile.onchange=()=>{const f=importFile.files&&importFile.files[0];
+    importFile.value='';if(!f)return;
+    if(f.size>2*1024*1024){toast('文件过大，不是有效备份','x');return;}
+    f.text().then(t=>{let obj;try{obj=JSON.parse(t);}catch(e){toast('文件不是有效 JSON','x');return;}
+      if(!validBackup(obj)){toast('不是小游戏工坊备份文件','x');return;}
+      if(!confirm('导入将覆盖当前收藏、成绩、排行与时长，确定继续？'))return;
+      applyBackup(obj);toast('数据导入完成','check');sfx('fav');renderMe();
+    }).catch(()=>toast('读取文件失败','x'));};
   card2.querySelector('#clearData').onclick=()=>{
     if(!confirm('确定清除全部数据？收藏、最佳成绩和本地排行榜都会清空。'))return;
-    ['favs','bests','recent','stats','haptic','history','nickname','migrated'].forEach(k=>{try{localStorage.removeItem('mg-'+k);}catch(e){}});
+    ['favs','bests','recent','stats','haptic','history','nickname','migrated','playtime','sound','statusFilter','sortBy'].forEach(k=>{try{localStorage.removeItem('mg-'+k);}catch(e){}});
     favs=[];bests={};recent=[];stats={plays:0,played:{}};history=[];nickname='我';
+    playtime={};statusFilter='all';sortBy='default';setSound(true);
     toast('数据已清除','check');renderMe();};
 }
+/* 数据备份：导出/导入 JSON（仅本机数据，不含账号信息） */
+function buildBackup(){return{app:'minigame-lab',version:2,exportedAt:new Date().toISOString(),
+  data:{favs,bests,recent,stats,history,nickname,playtime,sound:soundOn}};}
+function validBackup(o){return !!(o&&o.app==='minigame-lab'&&o.data&&typeof o.data==='object'
+  &&Array.isArray(o.data.favs)&&o.data.bests&&typeof o.data.bests==='object'
+  &&Array.isArray(o.data.history)&&o.data.stats&&typeof o.data.stats==='object');}
+function applyBackup(o){const d=o.data;
+  favs=d.favs.filter(id=>typeof id==='string');store('favs',favs);
+  bests=d.bests;store('bests',bests);
+  recent=Array.isArray(d.recent)?d.recent:[];store('recent',recent);
+  stats={plays:+d.stats.plays||0,played:d.stats.played||{}};store('stats',stats);
+  history=d.history.filter(r=>r&&typeof r.id==='string'&&isFinite(r.score)).slice(0,300);
+  store('history',history);
+  nickname=typeof d.nickname==='string'&&d.nickname?d.nickname.slice(0,12):'我';store('nickname',nickname);
+  playtime=(d.playtime&&typeof d.playtime==='object')?d.playtime:{};store('playtime',playtime);
+  if(typeof d.sound==='boolean')setSound(d.sound);}
+function exportData(){
+  const blob=new Blob([JSON.stringify(buildBackup(),null,2)],{type:'application/json'});
+  const a=document.createElement('a');const d=new Date();
+  a.href=URL.createObjectURL(blob);
+  a.download='minigame-lab-backup-'+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'.json';
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+  toast('备份已导出','download');}
+/* 音效开关（我的页与游戏页同步） */
+function setSound(on){soundOn=!!on;store('sound',soundOn);syncGpSound();}
+function syncGpSound(){const b=$('#gpSound');if(!b)return;
+  b.innerHTML=icon(soundOn?'volume':'volumeX',20);
+  b.setAttribute('aria-label',soundOn?'音效已开，点击关闭':'音效已关，点击开启');}
+$('#gpSound').onclick=()=>{setSound(!soundOn);vibrate(9);
+  toast(soundOn?'音效已开启':'音效已关闭',soundOn?'volume':'volumeX');
+  if(soundOn)sfx('fav');};
+/* 全屏（游戏页）：不支持的浏览器如实提示，不假装成功 */
+$('#gpFull').innerHTML=icon('expand',20);
+$('#gpFull').onclick=async()=>{vibrate(9);
+  try{
+    if(document.fullscreenElement)await document.exitFullscreen();
+    else{const el=$('#gamePage');
+      if(!el.requestFullscreen)throw new Error('unsupported');
+      await el.requestFullscreen();}
+  }catch(e){toast('此浏览器不支持网页全屏','expand');}};
+document.addEventListener('fullscreenchange',()=>{
+  $('#gpFull').setAttribute('aria-label',document.fullscreenElement?'退出全屏':'全屏');});
 /* 主题 */
 function setTheme(pref){
   document.documentElement.dataset.themePref=pref;
@@ -648,6 +787,7 @@ async function openGame(id){
   }finally{opening=false;}
 }
 async function startGame(game){
+  flushPlaytime();sessionGameId=game.id;sessionStart=Date.now();
   if(current)current.ctx.destroy();
   $('#scrim').classList.remove('on');
   $('#gpTitle').textContent=game.name;
@@ -660,7 +800,7 @@ async function startGame(game){
   stage.setAttribute('aria-label',game.name+'游戏区域');
   const ctx=makeCtx(game);
   current={game,ctx};
-  syncGpFav();
+  syncGpFav();syncGpSound();
   const hint=h('div','op-hint',game.controls&&game.controls[0]?game.controls[0]+'操作':'开始游戏');
   try{
     await loader.load(game,stage,ctx);
@@ -676,6 +816,8 @@ async function startGame(game){
   }
 }
 function closeGame(){
+  flushPlaytime();sessionGameId=null;sessionStart=0;
+  if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
   loader.destroy();if(current){current.ctx.destroy();current=null;}window.history.replaceState(null,'',location.pathname);
   $('#scrim').classList.remove('on');
   $('#gamePage').classList.remove('on');
@@ -720,7 +862,10 @@ document.addEventListener('dblclick',e=>{if(current)e.preventDefault();});
 /* 测试/调试钩子（不影响游玩） */
 window.__MG={get GAMES(){return GAMES;},loader,openGame,closeGame,startGame,switchTab,renderRank,achievement,gameRecords,
   get current(){return current;},get history(){return history;},get bests(){return bests;},
-  get favs(){return favs;},get tab(){return tab;}};
+  get favs(){return favs;},get tab(){return tab;},
+  get playtime(){return playtime;},get soundOn(){return soundOn;},
+  get statusFilter(){return statusFilter;},get sortBy(){return sortBy;},
+  buildBackup,validBackup,applyBackup,fmtDur,totalPlaytime,flushPlaytime,filteredGames};
 /* 启动：骨架屏 -> 内容交叉淡入 */
 setTheme(document.documentElement.dataset.themePref||'light');
 renderHome(true);
